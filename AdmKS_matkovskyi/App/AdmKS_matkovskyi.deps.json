@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AdmKS_matkovskyi/1.0.0": {
+        "runtime": {
+          "AdmKS_matkovskyi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AdmKS_matkovskyi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

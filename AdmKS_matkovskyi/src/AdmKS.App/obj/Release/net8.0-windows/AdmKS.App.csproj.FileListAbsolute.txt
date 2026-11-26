@@ -1,0 +1,14 @@
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\bin\Release\net8.0-windows\AdmKS_matkovskyi.exe
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\bin\Release\net8.0-windows\AdmKS_matkovskyi.deps.json
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\bin\Release\net8.0-windows\AdmKS_matkovskyi.runtimeconfig.json
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\bin\Release\net8.0-windows\AdmKS_matkovskyi.dll
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\bin\Release\net8.0-windows\AdmKS_matkovskyi.pdb
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS.App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS.App.AssemblyInfoInputs.cache
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS.App.AssemblyInfo.cs
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS.App.csproj.CoreCompileInputs.cache
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS_matkovskyi.dll
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\refint\AdmKS_matkovskyi.dll
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS_matkovskyi.pdb
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\AdmKS.App.genruntimeconfig.cache
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\src\AdmKS.App\obj\Release\net8.0-windows\ref\AdmKS_matkovskyi.dll

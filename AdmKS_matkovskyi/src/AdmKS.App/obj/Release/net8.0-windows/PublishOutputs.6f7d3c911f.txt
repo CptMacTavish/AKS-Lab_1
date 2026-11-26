@@ -1,0 +1,5 @@
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\App\AdmKS_matkovskyi.exe
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\App\AdmKS_matkovskyi.dll
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\App\AdmKS_matkovskyi.deps.json
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\App\AdmKS_matkovskyi.runtimeconfig.json
+D:\Maxtor\Навчання\Магістратура\АКС\AdmKS_matkovskyi\App\AdmKS_matkovskyi.pdb
